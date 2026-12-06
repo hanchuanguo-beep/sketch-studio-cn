@@ -1,0 +1,5 @@
+npm test
+Test Files  3 passed (3)
+Tests  29 passed (29)
+
+Captured from local validation on 2026-12-06.
